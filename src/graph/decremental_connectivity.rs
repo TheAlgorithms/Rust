@@ -1,10 +1,10 @@
 use std::collections::HashSet;
 
 /// A data-structure that, given a forest, allows dynamic-connectivity queries.
-/// Meaning deletion of an edge (u,v) and checking whether two vertecies are still connected.
+/// Meaning deletion of an edge (u,v) and checking whether two vertices are still connected.
 ///
 /// # Complexity
-/// The preprocessing phase runs in O(n) time, where n is the number of vertecies in the forest.
+/// The preprocessing phase runs in O(n) time, where n is the number of vertices in the forest.
 /// Deletion runs in O(log n) and checking for connectivity runs in O(1) time.
 ///
 /// # Sources
@@ -162,7 +162,7 @@ fn has_cycle(
 mod tests {
     use std::collections::HashSet;
 
-    // test forest (remember the assumptoin that roots are adjacent to themselves)
+    // test forest (remember the assumption that roots are adjacent to themselves)
     //              _              _
     //             \ /            \ /
     //              0              7

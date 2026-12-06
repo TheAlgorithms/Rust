@@ -1,5 +1,5 @@
 // Operations based around amicable numbers
-// Suports u32 but should be interchangable with other types
+// Supports u32 but should be interchangable with other types
 // Wikipedia reference: https://en.wikipedia.org/wiki/Amicable_numbers
 
 // Returns vec of amicable pairs below N

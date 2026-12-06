@@ -332,7 +332,7 @@ mod tests {
         let _bob_private = bob.get_private_key();
         let bob_public = bob.generate_public_key();
 
-        // generating shared key using the struct implemenations
+        // generating shared key using the struct implementations
         let alice_shared = alice.generate_shared_key(bob_public.as_str()).unwrap();
         let bob_shared = bob.generate_shared_key(alice_public.as_str()).unwrap();
         assert_eq!(alice_shared, bob_shared);
