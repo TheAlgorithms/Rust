@@ -362,7 +362,7 @@ mod tests {
 
         assert_eq!(list.length, 100);
 
-        // Ensure numbers were adderd back and we're able to traverse nodes
+        // Ensure numbers were added back and we're able to traverse nodes
         if let Some(val) = list.get(78) {
             assert_eq!(*val, 78);
         } else {

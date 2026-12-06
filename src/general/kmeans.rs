@@ -67,9 +67,9 @@ macro_rules! impl_kmeans {
             pub fn kmeans(xs: Vec<Vec<$kind>>, k: usize) -> Vec<usize> {
                 assert!(xs.len() >= k);
 
-                // Rather than pulling in a dependency to radomly select the staring
-                // points for the centroids, we're going to deterministally choose them by
-                // slecting evenly spaced points in `xs`
+                // Rather than pulling in a dependency to randomly select the staring
+                // points for the centroids, we're going to deterministically choose them by
+                // selecting evenly spaced points in `xs`
                 let n_per_cluster: usize = xs.len() / k;
                 let centroids: Vec<Vec<$kind>> =
                     (0..k).map(|j| xs[j * n_per_cluster].clone()).collect();
