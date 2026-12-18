@@ -312,6 +312,7 @@
     * [Prime Numbers](https://github.com/TheAlgorithms/Rust/blob/master/src/math/prime_numbers.rs)
     * [Quadratic Residue](https://github.com/TheAlgorithms/Rust/blob/master/src/math/quadratic_residue.rs)
     * [Random](https://github.com/TheAlgorithms/Rust/blob/master/src/math/random.rs)
+    * [Recaman Sequence](https://github.com/TheAlgorithms/Rust/blob/master/src/math/recaman_sequence.rs)
     * [ReLU](https://github.com/TheAlgorithms/Rust/blob/master/src/math/relu.rs)
     * [Sieve of Eratosthenes](https://github.com/TheAlgorithms/Rust/blob/master/src/math/sieve_of_eratosthenes.rs)
     * [Sigmoid](https://github.com/TheAlgorithms/Rust/blob/master/src/math/sigmoid.rs)
