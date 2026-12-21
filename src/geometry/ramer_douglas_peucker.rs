@@ -27,7 +27,7 @@ pub fn ramer_douglas_peucker(points: &[Point], epsilon: f64) -> Vec<Point> {
 }
 
 fn perpendicular_distance(p: &Point, a: &Point, b: &Point) -> f64 {
-    let num = (b.y - a.y) * p.x - (b.x - a.x) * p.y + b.x * a.y - b.y * a.x;
+    let num = (b - a).cross_prod(&(p - a));
     let den = a.euclidean_distance(b);
     num.abs() / den
 }
@@ -93,6 +93,18 @@ mod tests {
         let epsilon = 3.; // The epsilon is quite large, so the result will be a single line
         let result = ramer_douglas_peucker(&points, epsilon);
         assert_eq!(result, vec![a, e]);
+    }
+
+    #[test]
+    fn translated_path_preserves_bend() {
+        for offset in [0.0, 1_073_741_824.0] {
+            let points = [
+                Point::new(offset, offset),
+                Point::new(offset + 1.0, offset + 1.0),
+                Point::new(offset + 2.0, offset),
+            ];
+            assert_eq!(ramer_douglas_peucker(&points, 0.5), points);
+        }
     }
 
     #[test]
