@@ -1,4 +1,5 @@
 mod binary_search;
+mod binary_search_bounds;
 mod binary_search_recursive;
 mod exponential_search;
 mod fibonacci_search;
@@ -16,6 +17,8 @@ mod ternary_search_min_max_recursive;
 mod ternary_search_recursive;
 
 pub use self::binary_search::binary_search;
+pub use self::binary_search_bounds::lower_bound;
+pub use self::binary_search_bounds::upper_bound;
 pub use self::binary_search_recursive::binary_search_rec;
 pub use self::exponential_search::exponential_search;
 pub use self::fibonacci_search::fibonacci_search;
